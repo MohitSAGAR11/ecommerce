@@ -37,6 +37,17 @@ A modern, full-stack e-commerce solution built with high-performance architectur
 
 ---
 
+## ⚙️ Setup
+
+The app reads its database address from the `MONGODB_URI` environment variable. Without it the app stops with "The connection string is invalid". Never put the address in `application.properties`, because it contains a password.
+
+```bash
+export MONGODB_URI="mongodb+srv://<user>:<password>@<your-cluster>/"     # PowerShell: $env:MONGODB_URI = "..."
+./mvnw spring-boot:run
+```
+
+---
+
 ## 📂 Project Structure
 
 ```text
